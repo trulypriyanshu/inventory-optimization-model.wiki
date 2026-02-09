@@ -730,7 +730,7 @@ from sklearn.ensemble import RandomForestRegressor
 
 ### **Technical Support**
 - **GitHub Issues**: [Project Issues](https://github.com/trulypriyanshu/inventory-optimization-model/issues)
-- **Email**: priyanshu.bhardwaj@example.com
+- **Email**: iampriyanshubhardwaj@gmail.com
 
 ---
 

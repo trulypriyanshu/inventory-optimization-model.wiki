@@ -1,4 +1,4 @@
-# 📦 Inventory Optimization Model - Detailed Technical Documentation
+# 📦 Inventory Optimization Model (Documentation)
 
 ## 📋 Table of Contents
 1. [Executive Summary](#executive-summary)

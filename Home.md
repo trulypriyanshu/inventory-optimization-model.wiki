@@ -3,14 +3,17 @@
 ## 📋 Table of Contents
 1. [Executive Summary](#-executive-summary)
 2. [Mathematical Foundations](#-mathematical-foundations)
-3. [Algorithmic Implementation](#-algorithmic-implementation)
-4. [Statistical Assumptions](#-statistical-assumptions)
-5. [Data Processing Pipeline](#-data-processing-pipeline)
-6. [Business Logic & Rules](#-business-logic--rules)
-7. [Performance Metrics](#-performance-metrics)
-8. [Implementation Details](#-implementation-details)
-9. [Limitations & Assumptions](#-limitations--assumptions)
-10. [Validation & Testing](#-validation--testing)
+3. [Statistical Assumptions](#-statistical-assumptions)
+4. [Data Processing Pipeline](#-data-processing-pipeline)
+5. [Business Logic & Rules](#-business-logic--rules)
+6. [Performance Metrics & KPIs](#-performance-metrics--KPIs)
+7. [Implementation Details](#-implementation-details)
+8. [Limitations & Assumptions](#-limitations--assumptions)
+9. [Validation & Testing](#-validation--testing)
+10. [References & Further Reading](#-References--Further-Reading)
+11. [Future Enhancements](#-Future-Enhancements)
+12. [Support & Contact](#-Support--Contact)
+13. [Appendix: Sample Calculations](#-Appendix--Sample-Calculations)
 
 ## 🎯 Executive Summary
 

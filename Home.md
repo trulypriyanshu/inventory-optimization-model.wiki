@@ -1,19 +1,9 @@
 # 📦 Inventory Optimization Model (Documentation)
 
-## 📋 Table of Contents
-1. [Executive Summary](#-executive-summary)
-2. [Mathematical Foundations](#-mathematical-foundations)
-3. [Statistical Assumptions](#-statistical-assumptions)
-4. [Data Processing Pipeline](#-data-processing-pipeline)
-5. [Business Logic & Rules](#-business-logic--rules)
-6. [Performance Metrics & KPIs](#-performance-metrics--KPIs)
-7. [Implementation Details](#-implementation-details)
-8. [Limitations & Assumptions](#-limitations--assumptions)
-9. [Validation & Testing](#-validation--testing)
-10. [References & Further Reading](#-References--Further-Reading)
-11. [Future Enhancements](#-Future-Enhancements)
-12. [Support & Contact](#-Support--Contact)
-13. [Appendix: Sample Calculations](#-Appendix-Sample-Calculations)
+![Python](https://img.shields.io/badge/Python-3.13%2B-blue)
+![Statistical Analysis](https://img.shields.io/badge/Statistical-Analysis-orange)
+![Inventory Management](https://img.shields.io/badge/Inventory-Management-green)
+![Production Ready](https://img.shields.io/badge/Production-Ready-success)
 
 ## 🎯 Executive Summary
 

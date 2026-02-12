@@ -11,4 +11,4 @@
 10. [References & Further Reading](#-References--Further-Reading)
 11. [Future Enhancements](#-Future-Enhancements)
 12. [Support & Contact](#-Support--Contact)
-13. [Appendix: Sample Calculations](#-Appendix--Sample-Calculations)
+13. [Appendix: Sample Calculations](#-Appendix-Sample-Calculations)

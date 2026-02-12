@@ -1,16 +1,16 @@
 # 📦 Inventory Optimization Model (Documentation)
 
 ## 📋 Table of Contents
-1. [Executive Summary](#executive-summary)
-2. [Mathematical Foundations](#mathematical-foundations)
-3. [Algorithmic Implementation](#algorithmic-implementation)
-4. [Statistical Assumptions](#statistical-assumptions)
-5. [Data Processing Pipeline](#data-processing-pipeline)
-6. [Business Logic & Rules](#business-logic--rules)
-7. [Performance Metrics](#performance-metrics)
-8. [Implementation Details](#implementation-details)
-9. [Limitations & Assumptions](#limitations--assumptions)
-10. [Validation & Testing](#validation--testing)
+1. [Executive Summary](#-executive-summary)
+2. [Mathematical Foundations](#-mathematical-foundations)
+3. [Algorithmic Implementation](#-algorithmic-implementation)
+4. [Statistical Assumptions](#-statistical-assumptions)
+5. [Data Processing Pipeline](#-data-processing-pipeline)
+6. [Business Logic & Rules](#-business-logic--rules)
+7. [Performance Metrics](#-performance-metrics)
+8. [Implementation Details](#-implementation-details)
+9. [Limitations & Assumptions](#-limitations--assumptions)
+10. [Validation & Testing](#-validation--testing)
 
 ## 🎯 Executive Summary
 
